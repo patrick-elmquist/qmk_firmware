@@ -1,23 +1,15 @@
 {
     "manufacturer": "oldman",
     "keyboard_name": "endgame",
-    "url": "https://github.com/albinoa-zebra",
-    "usb": {
-        "device_version": "6.6.6",
-        "pid": "0x0000",
-        "vid": "0xFEED"
+    "audio": {
+        "driver": "pwm_hardware"
     },
     "bootloader": "rp2040",
-    "processor": "RP2040",
+    "caps_word": {
+        "both_shifts_turns_on": true,
+        "enabled": true
+    },
     "diode_direction": "COL2ROW",
-    "matrix_pins": {
-        "cols": ["GP27", "GP29", "GP28", "GP26", "GP15", "GP4", "GP3", "GP0", "GP1", "GP2"],
-        "rows": ["GP14", "GP13", "GP12", "GP11"]
-    },
-    "ws2812": {
-        "driver": "vendor",
-        "pin": "GP16"
-    },
     "features": {
         "audio": false,
         "backlight": false,
@@ -34,9 +26,20 @@
         "rgb_matrix": false,
         "rgblight": false
     },
-    "caps_word": {
-        "both_shifts_turns_on": true,
-        "enabled": true
+    "matrix_pins": {
+        "cols": ["GP27", "GP29", "GP28", "GP26", "GP15", "GP4", "GP3", "GP0", "GP1", "GP2"],
+        "rows": ["GP14", "GP13", "GP12", "GP11"]
+    },
+    "processor": "RP2040",
+    "url": "https://github.com/albinoa-zebra",
+    "usb": {
+        "device_version": "6.6.6",
+        "pid": "0x0000",
+        "vid": "0xFEED"
+    },
+    "ws2812": {
+        "driver": "vendor",
+        "pin": "GP16"
     },
     "layouts": {
         "LAYOUT_eg": {
@@ -79,5 +82,5 @@
                 {"label": "K39", "matrix": [3, 9], "x": 35, "y": 0}
             ]
         }
-    },
+    }
 }
